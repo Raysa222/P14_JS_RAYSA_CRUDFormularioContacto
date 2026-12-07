@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>	
+	<meta charset="UTF-8">
+    <meta name="author" content="Raysa Laura">
+    <meta name="description" content="RARCHIVOS">
+	<meta name="keywords" content="ARCHIVOS, CONTACTOS, FORMULARIO">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="js/crud-contactos.js" defer></script>
+    <link rel="stylesheet" href="styles/style.css">
+    <title>Contactate con RARCHIVOS</title>
+</head>
+<body>
+<header>
+   <div class="barra-menu">
+        <a class="logo" href="index.html">
+            <img src="images/rarchivos.png" alt="Pulse Logo" title="RARCHIVOS" width="150" height="80">
+        </a>
+        <nav>
+            <ul class="menu">             
+                <li><a href="index.html">Página principal</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="trabajo.html">Nuestro trabajo</a></li>
+                <li><a href="contacto.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </div>   
+</header>
+
+<main>
+    <section class="formulario">
+        <h3 id="seccion-contacto">Hablemos de los servicios que necesitas</h3>
+        
+        <!-- FORMULARIO (CREATE / UPDATE) -->
+        <form class="formulario-contacto" id="form-contacto">
+            <!-- Campo oculto para guardar el ID cuando estamos editando -->
+            <input type="hidden" id="contacto-id">
+
+            <div class="fila">
+                <div class="campo">
+                    <label for="nombre"><b>Nombre</b></label>
+                    <input type="text" id="nombre" placeholder="Nombres..." required>
+                </div>
+                <div class="campo">
+                    <label for="apellidos"><b>Apellidos</b></label>
+                    <input type="text" id="apellidos" placeholder="Apellidos..." required>
+                </div>
+            </div>
+            <div class="campo">
+                <label for="correo"><b>Correo electrónico</b></label>
+                <input type="email" id="correo" placeholder="Correo..." required>
+            </div>
+            <div class="campo">
+                <label for="servicio"><b>Servicio que requiere</b></label>
+                <input type="text" id="servicio" placeholder="Requiero..." required>
+            </div>
+            <div class="campo">
+                <label for="mensaje"><b>¿Tienes una consulta adicional?</b></label>
+                <textarea rows="4" id="mensaje" placeholder="Cuéntanos más..."></textarea>
+            </div>
+
+            <div class="acciones-formulario">
+                <button type="submit" id="btn-guardar">Guardar contacto</button>
+                <button type="button" id="btn-cancelar" class="btn-secundario" style="display: none;">Cancelar edición</button>
+            </div>
+        </form>
+
+        <!-- LISTADO DE CONTACTOS (READ / UPDATE / DELETE) -->
+        <div class="contenedor-tabla">
+            <h3>Contactos Registrados</h3>
+            <table class="tabla-contactos">
+                <thead>
+                    <tr>
+                        <th>Nombre completo</th>
+                        <th>Correo</th>
+                        <th>Servicio</th>
+                        <th>Consulta</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-contactos">
+                    <!-- Aquí JavaScript insertará las filas dinámicamente -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="pie-pagina">
+        <div class="columnas">
+            <ul>
+                <li><b>Servicios</b></li>
+                <li><a href="servicios.html">Digitalización</a></li>
+                <li><a href="servicios.html">Conservación</a></li>
+                <li><a href="servicios.html">Encuadernación</a></li>
+            </ul>
+            <ul>
+                <li><b>Nosotros</b></li>
+                <li><a href="nosotros.html">Equipo de trabajo</a></li>
+            </ul>
+            <ul>
+                <li><b>Contáctanos</b></li>
+                <li><a href="contacto.html">Formulario de contacto</a></li>
+                <li><a href="contacto.html">Enviar mensaje</a></li>
+            </ul>
+        </div>
+    </div>
+    <p class="derechos">&copy; 2026 <a href="index.html" target="_blank">RARCHIVOS SRL</a></p>	 
+</footer>
+
+<script src="js/crud-contactos.js"></script>
+</body>
+</html>
